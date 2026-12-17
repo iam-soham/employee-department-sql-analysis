@@ -8,7 +8,7 @@
 
 One department has many employees. `employees.dept_id` is a foreign key to `department.dept_id`.
 
-![ER diagram](images/er-diagram.png)
+![ER diagram](er-diagram.png)
 
 | Table | Rows | Columns |
 |---|---|---|
@@ -53,7 +53,7 @@ WHERE salary_rank = 1;
 
 ## Query editor
 
-![SQL script in MySQL Workbench](images/mysql-workbench.png)
+![SQL script in MySQL Workbench](mysql-workbench.png)
 
 ## How to run
 
